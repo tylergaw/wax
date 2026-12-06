@@ -39751,12 +39751,12 @@
       ],
       "labels": [
         {
-          "name": "Mute",
+          "name": "BMG",
           "catno": "964143601",
           "entity_type": "1",
           "entity_type_name": "Label",
-          "id": 26391,
-          "resource_url": "https://api.discogs.com/labels/26391"
+          "id": 1003,
+          "resource_url": "https://api.discogs.com/labels/1003"
         },
         {
           "name": "BMG",
@@ -39765,6 +39765,22 @@
           "entity_type_name": "Label",
           "id": 1003,
           "resource_url": "https://api.discogs.com/labels/1003"
+        },
+        {
+          "name": "Mute",
+          "catno": "964143601",
+          "entity_type": "1",
+          "entity_type_name": "Label",
+          "id": 26391,
+          "resource_url": "https://api.discogs.com/labels/26391"
+        },
+        {
+          "name": "Mute",
+          "catno": "4099964143607",
+          "entity_type": "1",
+          "entity_type_name": "Label",
+          "id": 26391,
+          "resource_url": "https://api.discogs.com/labels/26391"
         }
       ],
       "artists": [

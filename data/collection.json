@@ -43388,6 +43388,22 @@
           "entity_type_name": "Label",
           "id": 2311,
           "resource_url": "https://api.discogs.com/labels/2311"
+        },
+        {
+          "name": "Dress Up",
+          "catno": "19957106214",
+          "entity_type": "1",
+          "entity_type_name": "Label",
+          "id": 36910,
+          "resource_url": "https://api.discogs.com/labels/36910"
+        },
+        {
+          "name": "UMe",
+          "catno": "19957106214",
+          "entity_type": "1",
+          "entity_type_name": "Label",
+          "id": 68029,
+          "resource_url": "https://api.discogs.com/labels/68029"
         }
       ],
       "artists": [

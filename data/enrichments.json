@@ -2335,21 +2335,21 @@
   },
   {
     "id": "5280391",
-    "description": "Blue Clear",
-    "humanReadableColor": "Blue Clear",
+    "description": "Blue Translucent",
+    "humanReadableColor": "Blue Translucent",
     "cssReadableColors": [
       "blue"
     ],
     "pattern": null,
-    "texture": "clear",
+    "texture": "translucent",
     "discs": [
       {
-        "humanReadableColor": "Blue Clear",
+        "humanReadableColor": "Blue Translucent",
         "cssReadableColors": [
           "blue"
         ],
         "pattern": null,
-        "texture": "clear"
+        "texture": "translucent"
       }
     ]
   },

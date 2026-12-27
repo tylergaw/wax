@@ -38737,7 +38737,15 @@
       "labels": [
         {
           "name": "Epitaph",
-          "catno": "6420-1",
+          "catno": "86420-1TTE",
+          "entity_type": "1",
+          "entity_type_name": "Label",
+          "id": 61599,
+          "resource_url": "https://api.discogs.com/labels/61599"
+        },
+        {
+          "name": "Epitaph",
+          "catno": "86420-1",
           "entity_type": "1",
           "entity_type_name": "Label",
           "id": 61599,
